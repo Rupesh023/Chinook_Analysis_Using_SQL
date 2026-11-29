@@ -21,7 +21,7 @@ Chinook is a sample database representing a digital music store, modeled after a
 ## Tools Used
  
 - MySQL
-- MySQL Workbench (or your preferred MySQL client)
+- MySQL Workbench 
 ## How to Run
  
 1. Clone this repository
@@ -35,5 +35,5 @@ Chinook is a sample database representing a digital music store, modeled after a
 ---
  
 **Author:** Rupesh023
-**Contact:** *(optional — LinkedIn/email)*
+**Contact:** *(kumarrupesh230299@gmail.com)*
  
